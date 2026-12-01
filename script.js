@@ -1,5 +1,5 @@
 // Адрес твоего бэкенда на Bothost (без слэша на конце!)
-const API_BASE_URL = "https://bot-1795979160-3351-dimonochnik-razrab.bothost.tech";
+const API_BASE_URL = "https://mini-app-dimkadeveloper.mia0.amvera.tech.amvera.io";
 
 if (window.Telegram && window.Telegram.WebApp) {
     Telegram.WebApp.ready();
